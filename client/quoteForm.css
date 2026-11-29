@@ -25,7 +25,7 @@ font-weight:700;
 letter-spacing:1.5px;
 margin-bottom:15px
 }
-.quote-content h1{
+.quote-content h1,.quote-content h2.qc-title{
 font-size:25px;
 line-height:1.2;
 color:#141414;
@@ -190,7 +190,7 @@ width:100%
 .quote-content{
 padding:10px 5px 25px
 }
-.quote-content h1{
+.quote-content h1,.quote-content h2.qc-title{
 font-size:22px
 }
 .quote-content>p{
