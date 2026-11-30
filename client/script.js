@@ -856,14 +856,14 @@ document.addEventListener("click", function (e) {
     const msg = encodeURIComponent("Hello The Fire Wala, my extinguisher health check result: " + title.replace(/^\S+\s/, "") + ". Please share refilling quote. Number of cylinders: ");
     out.className = "hc-result show " + level;
     out.innerHTML = "<h3>" + title + "</h3><p>" + text + "</p>" +
-      '<a class="btn whatsapp-btn" target="_blank" rel="noopener noreferrer" href="' + wa + msg + '">WhatsApp for refilling ₹100/kg</a>';
+      '<a class="btn whatsapp-btn" target="_blank" rel="noopener noreferrer" href="' + wa + msg + '">WhatsApp for refilling ₹99/kg</a>';
     if (typeof tfwTrack === "function") tfwTrack("health_check_result", { risk_level: level });
   });
 })();
 
 
 // =========================================
-// PRICE CALCULATOR (ABC, Rs.100/kg + GST)
+// PRICE CALCULATOR (ABC, Rs.99/kg + GST)
 // =========================================
 (function () {
   const size = document.getElementById("calcSize");
@@ -871,7 +871,7 @@ document.addEventListener("click", function (e) {
   const out = document.getElementById("calcOut");
   const wa = document.getElementById("calcWa");
   if (!size || !qty || !out || !wa) return;
-  const RATE = 100, GST = 0.18;
+  const RATE = 99, GST = 0.18;
   function inr(n) { return "₹" + Math.round(n).toLocaleString("en-IN"); }
   function update() {
     const kg = Number(size.value) || 0;
