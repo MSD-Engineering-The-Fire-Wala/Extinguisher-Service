@@ -54,6 +54,9 @@
     .check-list{list-style:none;padding:0;margin:1rem 0;display:grid;gap:.6rem}
     .check-list li{padding:.7rem .9rem;border-radius:10px;background:#fff;border:1px solid #e5e7eb}
     .check-list li::before{content:"✅ ";}
+    /* page runs in standards mode (Year-End page runs in quirks mode): keep hero clear of the fixed nav */
+    header.hero{margin-top:90px}
+    @media (max-width:768px){header.hero{margin-top:113px}}
   </style>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
   <!-- Google Tag Manager -->
