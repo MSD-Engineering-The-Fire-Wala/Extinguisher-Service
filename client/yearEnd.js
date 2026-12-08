@@ -47,7 +47,7 @@
 
     const msg = "Hello The Fire Wala, I want a Year-End offer quote: " + n + " x " + cap + " " + c.unit + " " + type.value +
       " (estimate " + inr(total) + " + GST).";
-    wa.href = "https://wa.me/917772078610?text=" + encodeURIComponent(msg);
+    wa.href = "https://wa.me/917772078601?text=" + encodeURIComponent(msg);
   }
 
   type.addEventListener("change", function () { fillSizes(); update(); });

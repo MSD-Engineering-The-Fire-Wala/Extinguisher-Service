@@ -128,7 +128,7 @@ async function sendServiceRequest(form) {
   };
 
   if (SHEET_WEBAPP_URL.indexOf("https://") !== 0) {
-    throw new Error("Form abhi setup ho raha hai. Kripya WhatsApp 77720 78610 par message karein.");
+    throw new Error("Form abhi setup ho raha hai. Kripya WhatsApp 77720 78601 par message karein.");
   }
 
   // text/plain avoids a CORS preflight; Apps Script reads the raw body
@@ -836,7 +836,7 @@ document.addEventListener("click", function (e) {
   const quiz = document.getElementById("hcQuiz");
   const out = document.getElementById("hcResult");
   if (!quiz || !out) return;
-  const wa = "https://wa.me/917772078610?text=";
+  const wa = "https://wa.me/917772078601?text=";
   quiz.addEventListener("submit", function (e) {
     e.preventDefault();
     const fd = new FormData(quiz);
@@ -881,7 +881,7 @@ document.addEventListener("click", function (e) {
     out.innerHTML = "Estimated: <b>" + inr(base) + "</b> + GST (" + inr(total) + " incl. 18% GST)<br>" +
       (n >= 4 ? "✅ FREE pickup &amp; drop included" : "Add " + (4 - n) + " more cylinder(s) for FREE pickup &amp; drop");
     const msg = "Hello The Fire Wala, I want refilling quote: " + n + " x " + kg + " kg ABC cylinders (estimate " + inr(base) + " + GST).";
-    wa.href = "https://wa.me/917772078610?text=" + encodeURIComponent(msg);
+    wa.href = "https://wa.me/917772078601?text=" + encodeURIComponent(msg);
   }
   size.addEventListener("change", update);
   qty.addEventListener("input", update);
